@@ -175,6 +175,8 @@ agent = ResearchAgent(model="ollama/llama3.1")
 | `demographics_census` | $0.001 | US Census data by state/county/zip |
 | `demographics_datasets` | $0.001 | Search Data.gov datasets |
 
+> *Data sourced from OpenAlex, Crossref, PubMed, PubChem, arXiv, US Census Bureau, Data.gov, and Tavily.*
+
 ## How It Works
 
 ```
